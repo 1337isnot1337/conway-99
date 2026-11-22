@@ -13,3 +13,10 @@ Does a simple graph on 99 vertices exist in which every vertex has degree 14, ev
 - [Research catalog](CONTENTS.md) links the arguments, supporting notes, and certificates by topic.
 - [Reproduce the checks](experiments/README.md) with `make verify` and browse the experiment logs.
 - [Research ledger](STATE.md) records the scope of each search, prior work, and unresolved cases.
+
+<details>
+<summary>Citation and sources</summary>
+
+If you use or write about these results, please credit the authors named in the work and link to the [Conway’s 99-graph project](https://itsdavis.com/projects/conway-99/). For a specific structural bound or computation, please cite its proof or certificate.
+
+</details>
