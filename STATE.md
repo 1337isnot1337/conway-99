@@ -1,6 +1,6 @@
 # Conway 99 research ledger
 
-The endpoint is an explicit graph satisfying srg(99,14,1,2), or a verified contradiction that applies to every such graph. Neither has been obtained. All computations here are local and unrefereed.
+The existence of a strongly regular graph with parameters (99, 14, 1, 2) remains open. This ledger records the constructions tested locally and the cases the computations rule out.
 
 ## Scope of the unrestricted computations
 

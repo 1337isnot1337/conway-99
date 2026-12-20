@@ -1,8 +1,8 @@
 # Conway's 99-graph problem
 
-[Conway's 99-graph project page](https://1337isnot1337.github.io/projects/conway-99/) — an illustrated overview of the design, scope, and source.
+[Illustrated project page](https://itsdavis.com/projects/conway-99/)
 
-Does a simple graph on 99 vertices exist in which every vertex has degree 14, every adjacent pair has one common neighbor, and every nonadjacent pair has two? **The existence question remains open.** This repository records structural bounds, exact certificates, and construction searches for this graph. The work is unrefereed.
+Can a simple graph have 99 vertices, each with 14 neighbors, if adjacent vertices share exactly one neighbor and nonadjacent vertices share exactly two? **The existence question remains open.**
 
 | Research topic | Main result |
 | --- | --- |
