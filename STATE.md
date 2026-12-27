@@ -132,6 +132,8 @@ The [three-root incidence and capacity bound](research/grids-and-triangles/104-g
 
 The [zero-grid triangle capacity inequality](research/grids-and-triangles/zero-triangle-capacity.md) raises the lower bound to **39 triangles on at most two grids**. In any partition into 33 triangles on no grids, at least 149 pairs of its triangles have exactly one or two cross-edges.
 
+The bound is now **41 triangles on at most two grids**. Charging unused witnesses at every positive grid degree leaves one possible population with at most 40 such triangles. It has a single incidence of a degree-four triangle, but every triangle contributes three incidences. The proof and finite checks are in <https://github.com/1337isnot1337/conway-99/pull/7> by orda-aska.
+
 For any triangle, the spectrum of its induced 60-point exterior is determined by the 36-point cubic neighborhood. The [exterior spectrum and transitivity proof](research/grids-and-triangles/triangle-exterior.md) excludes vertex-transitivity of this induced graph, even for symmetries that need not extend to all 99 vertices. All 66,327 marked orbital unions fail. Replay with `make verify-triangle-exterior`.
 
 The same [exterior argument](research/grids-and-triangles/triangle-exterior.md) characterizes full triangles without computing any group. An exterior is walk-regular exactly when its triangle lies on six grids. At least 211 of the 231 triangles therefore have two exterior vertices with different return-walk counts at some length through eight.

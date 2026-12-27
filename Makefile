@@ -5,7 +5,7 @@ CERTIFICATES := $(addprefix $(WORKSPACE)/level-seven-certificate-,28.json 30.jso
 
 .PHONY: verify-level-seven-standalone verify-level-seven-lean
 .PHONY: verify
-verify: $(CERTIFICATES)
+verify: $(CERTIFICATES) verify-low-triangle-41
 	cd $(WORKSPACE) && "$(PYTHON)" hoffman_singleton_double.py
 	cd $(WORKSPACE) && "$(PYTHON)" involution_six_axis_cover.py
 	cd $(WORKSPACE) && "$(PYTHON)" grid_intersections.py
@@ -155,6 +155,11 @@ verify-low-triangle-cover:
 .PHONY: verify-zero-triangle-capacity
 verify-zero-triangle-capacity:
 	cd $(WORKSPACE) && "$(PYTHON)" zero_triangle_capacity.py
+
+.PHONY: verify-low-triangle-41
+verify-low-triangle-41:
+	"$(PYTHON)" -I -B $(WORKSPACE)/low_triangle_41.py
+	"$(PYTHON)" -I -B $(WORKSPACE)/test_low_triangle_41.py
 
 verify-level-seven-standalone: $(CERTIFICATES)
 	"$(PYTHON)" -O -B -W error "$(WORKSPACE)/level_seven_standalone_verify.py"

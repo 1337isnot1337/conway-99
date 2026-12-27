@@ -27,6 +27,10 @@ The full proof that two triangles on six grids cannot intersect is an additional
 
 The [nine-triangle cover exclusion](../research/grids-and-triangles/nine-triangle-cover.md) has a separate SAT replay. Install `python-sat` in the verification environment and place CaDiCaL and DRAT-trim on the executable path or set `CADICAL` and `DRAT_TRIM`. Run `make verify-nine-triangle-cover`. The complete replay used CaDiCaL 3.1.0 at `6b3d70b` and DRAT-trim at `2e3b2dc`.
 
+The 41-triangle certificate uses only the Python standard library. Run `make verify-low-triangle-41` to check the 868 degree tuples, the last population and the independent expansion. It also runs as part of `make verify`.
+
+For `make verify-ten-grid-bound` and `make verify-104-grid-bound`, install `python-flint` and `ortools` in the verification environment. Leave Python assertions enabled. The 104-grid target checks the last inequality and its three-root cases. The ten-grid and full-axis exclusions have separate replay targets.
+
 ## Explore the archive
 
 Run the individual research scripts from [`experiments/workspace/`](workspace/). The Python and C++ sources, certificate JSON, candidate arrays, and cached moment data share this directory because the scripts use sibling paths.

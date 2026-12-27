@@ -49,6 +49,7 @@ Every structural result below concerns a hypothetical strongly regular graph wit
 - [At most 104 grids](research/grids-and-triangles/104-grid-bound.md) combines the common prism-pair exclusion with the three-root table and integer witness count. Every vertex lies on a triangle of grid degree at most two.
 - [At least 36 triangles on at most two grids](research/grids-and-triangles/low-triangle-cover.md) excludes the possible 33-triangle partition and forces a nine-point grid at equality.
 - [At least 39 triangles on at most two grids](research/grids-and-triangles/zero-triangle-capacity.md) follows by counting the witnesses lost to partners on no grid.
+- At least **41 triangles** lie on at most two grids. The degree count and divisibility argument by orda-aska is at <https://github.com/1337isnot1337/conway-99/blob/29c4031aee1811364e26f141431f8535b087c7a6/research/grids-and-triangles/low-triangle-41.md>.
 
 - [Disconnected endpoint graph](research/involutions/connected-endpoint-squares.md) allows repeated endpoint pairs and forces component sizes six and one when all 21 squares have one shared axis.
 - [Distinct endpoint pairs](research/involutions/distinct-endpoint-squares.md) rules out every assignment of centers when all 21 squares have one shared axis and their endpoint pairs are distinct. The proof uses two exact norm counts.
