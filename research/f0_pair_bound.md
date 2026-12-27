@@ -59,7 +59,7 @@ The constant 210 is attainable in this cubic calculation. Use three six-sets $R$
 
 ## Exact census
 
-The [verifier](../experiments/workspace/f0_pair_bound.py) uses only the 18 adjacency masks of the fixed component, in the order of the [original domain](../experiments/logs/root-prism-free/f0-exterior-row-domains02.json.gz). It reconstructs the 480 signatures from the Gram and mixed quotas, inverts $K$ over the rationals, and tests every possible nonedge and all 68,394 eligible edges with integer determinants. It checks the ordered signature and edge hashes before reporting zero-based edge IDs. The 36 selector covers also follow from unit Gram quotas.
+The [verifier](../experiments/workspace/f0_pair_bound.py) uses only the 18 adjacency masks of the fixed component, in the order of the [original domain](../experiments/logs/root-prism-free/f0-exterior-row-domains02.json.gz). It reconstructs the 480 signatures from the Gram and mixed quotas, inverts $K$ over the rationals, and tests every possible nonedge and all 68,394 eligible edges with integer determinants. It checks the ordered signature and edge hashes before reporting zero-based edge IDs. For each of the 36 selector covers it checks that the two signatures share exactly two sites with a common-neighbor quota of one. Selecting both signatures would use that quota twice.
 
 For example, edge 193 joins signatures 0 and 390. Its residual two-by-two determinant is $1432\cdot1360-1432^2=-103104$. Negative determinants forbid the corresponding state. A passing determinant gives only a necessary condition.
 

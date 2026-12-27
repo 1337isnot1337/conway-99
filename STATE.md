@@ -2,15 +2,19 @@
 
 The existence of a strongly regular graph with parameters (99, 14, 1, 2) remains open. This ledger records the constructions tested locally and the cases the computations rule out.
 
+## The fixed F0 component
+
+[The two-point argument by orda-aska](https://github.com/1337isnot1337/conway-99/pull/8) uses the omitted cubic component to forbid 336 edges, including 168 outside the earlier union of literal and spectral zeros. Of 5,364 support records, 3,156 fail the spectral test and a further 1,320 fail the pair test. The remaining 888 records cover 24 of 84 targets. The verifier checks that each of the 36 excluded selector pairs would exceed a unit Gram quota. Run `make verify-f0-pair-bound` to reproduce the comparison and the tests.
+
+## Checkpoint 95
+
 Checkpoint 95 accepts the [complete independent spectral-gap literal replay](experiments/logs/root-prism-free/f0-recorded-triangle-spectral-gap-literal-root-acceptance01.json): all 5,364 recorded triangles, 37,548 exact principal minors and all target origins. It confirms the 3,156 forbidden triangle indicators and both equivalent row families. Worker/owner times are 13.516/13.725 seconds under 30/45-second limits. Every exact terminal byte is preserved; root verifies the failed-index and complete row-key hashes. No native or optimizer call belongs to that replay.
 
-The [new native preparation](research/root_prism_free_f0_triangle_gap_native_preparation.md) preserves the entire accepted 39,512,348-byte model and appends exactly 3,156 unit-zero rows. Expected dimensions are 80,730 variables, 303,951 rows and 3,340,452 terms. Producer, full independent checker, actual configuration, CI and workflow pass source review. A missing nested transport-receipt comparison was added before any execution; the unrun draft remains preserved.
+[The native build and independent replay](https://github.com/1337isnot1337/conway-99/actions/runs/44650016002) both passed on the first attempt. All 40 output files were recovered from the job logs and checked against their recorded lengths and digests. [The receipt](https://github.com/1337isnot1337/conway-99/blob/eabe26ab7379f23ddf235c0e281aba55ce5326a2/experiments/logs/root-prism-free/f0-triangle-gap-native-root-acceptance01.json) identifies the source, the gate and the file set. The parent model is the first 39,512,348 bytes of the 39,562,844-byte result. The 50,496-byte suffix sets exactly the 3,156 failed indicators to zero. This gives 80,730 variables, 303,951 constraints and 3,340,452 coefficient occurrences. The later two-point exclusions are separate from that model.
 
-The [one-build gate](experiments/logs/root-prism-free/f0-triangle-gap-native-ci-root-gate01.json) binds 33 dependencies and a 36-path workflow. It authorizes one native preparation and separate full protobuf replay, with four separately owned phases, zero optimizer calls and no retry. Actual build/replay results are pending at this checkpoint. All ten authority statuses and twenty-five links use completed actual records.
+This run used the one authorized build and replay. It made no optimizer call. Neither the incidence query nor a new gap-model query was run. The earlier combined query returned UNKNOWN without a vector. No new query is authorized here.
 
-The old incidence query remains unrun. Fresh gap-model query sources are preserved as preparation; no new query configuration, preflight gate or production gate is issued here. The previous combined query remains UNKNOWN with no returned vector. A later query will use the explicit non-LP portfolio only after actual model and preflight acceptance.
-
-The [conditional weight-18 review](research/root_grid_low_triangle_39_weight18.md) states the missing applicability assumptions in the external 39-low-triangle case. A broader population argument and its independent review are in progress. The next F0 mathematical preparation examines the spectral-gap test on the complete eligible-triangle family. These lanes do not authorize another concurrent heavy computation. General exterior pair caps, compatible second-component completion, the other component cases and unrestricted existence remain open.
+The support ledger covers a fixed first component. Completion of the second component, the other component cases and unrestricted existence remain open.
 
 ## Earlier checkpoints
 

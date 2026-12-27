@@ -1,6 +1,12 @@
 # Research catalog
 
-Checkpoint 95 accepts the [complete independent 5,364-triangle spectral-gap replay](experiments/logs/root-prism-free/f0-recorded-triangle-spectral-gap-literal-root-acceptance01.json) and authorizes one [native append and complete independent replay](research/root_prism_free_f0_triangle_gap_native_preparation.md). Exactly 3,156 existing indicators are forced to zero; all parent bytes remain unchanged, giving an expected 303,951-row model. Actual native results remain pending. Fresh non-LP query sources are prepared without a new query configuration or execution gate. The [39-triangle weight-18 note](research/root_grid_low_triangle_39_weight18.md) keeps its applicability assumptions explicit. No graph or unrestricted contradiction is claimed.
+## Fixed F0 component
+
+In [the two-point calculation by orda-aska](https://github.com/1337isnot1337/conway-99/pull/8), the omitted cubic component forces 336 exterior edges to zero. Of those, 168 lie outside the previously recorded union of 1,956 zeros. The calculation eliminates a further 1,320 of the 2,208 triangle records that passed the determinant test. The remaining 888 records cover 24 targets. This result concerns one fixed component and does not settle the existence question.
+
+[Checkpoint 95](https://github.com/1337isnot1337/conway-99/blob/eabe26ab7379f23ddf235c0e281aba55ce5326a2/experiments/logs/root-prism-free/f0-triangle-gap-native-root-acceptance01.json) preserves the complete 303,951-row model and its independent replay. The model retains the parent bytes and appends the 3,156 triangle zeros from the earlier spectral test. It predates the two-point calculation. [The original run](https://github.com/1337isnot1337/conway-99/actions/runs/44650016002) made no optimizer call.
+
+## Earlier checkpoints
 
 Checkpoint 94 accepts the [complete 300,795-row native model](experiments/logs/root-prism-free/f0-triangle-incidence-native-root-acceptance01.json) and preserves all 40 original output files. The [bounded spectral-gap test](research/root_prism_free_f0_recorded_triangle_spectral_gap_results.md) reports 3,156 negative three-by-three minors among the 5,364 recorded triangles; complete independent record replay is pending. The [prepared explicit non-LP query](research/root_prism_free_f0_triangle_incidence_query.md) remains unrun while those unit-zero rows are prepared for the next model. The [componentwise bounds](research/root_prism_free_f0_target_color_component_bounds.md) and [four-cycle identity](research/root_prism_free_f0_exterior_four_cycle_identity.md) are recorded without changing the native model. No graph or unrestricted contradiction is claimed.
 

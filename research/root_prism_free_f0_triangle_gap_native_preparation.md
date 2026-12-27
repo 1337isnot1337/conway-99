@@ -1,8 +1,9 @@
 # Native append of the certified triangle zeros
 
-Checkpoint 95 authorizes one preparation and one separate complete protobuf
-replay. Their actual outcomes are pending at this publication. No optimizer
-call belongs to this preparation.
+[The original checkpoint 95 run](https://github.com/1337isnot1337/conway-99/actions/runs/44650016002) completed the native build
+and the independent protobuf replay. [The acceptance record](https://github.com/1337isnot1337/conway-99/blob/eabe26ab7379f23ddf235c0e281aba55ce5326a2/experiments/logs/root-prism-free/f0-triangle-gap-native-root-acceptance01.json)
+lists all 40 files recovered from the run and the checks on their contents.
+The run made no optimizer call.
 
 ## Accepted mathematical input
 
@@ -26,7 +27,7 @@ row, so it is not duplicated.
 
 ## Exact native change
 
-| Quantity | Accepted parent | Expected new model |
+| Quantity | Accepted parent | Verified new model |
 | --- | ---: | ---: |
 | Variables | 80,730 | 80,730 |
 | Constraints | 300,795 | 303,951 |
@@ -83,12 +84,14 @@ identities. Export does not itself accept a model.
 
 ## Search and remaining scope
 
-The earlier incidence-model query and its configuration remain unrun.
-Fresh query runner, CI and terminal-checker sources are being prepared
-for the new model, using the same explicit non-LP portfolio and a
-600-second solver clock. Actual new-model acceptance, a configuration
-using its real hash, a zero-solve preflight and a separate production
-gate are still required.
+The 39,562,844-byte result has SHA-256
+`39214fee13d9afeb44486d610206bec8039c0640064ee657fd5b153b74c93534`.
+Its 50,496-byte suffix contains all 3,156 unit constraints in the recorded
+order. Removing that suffix recovers the accepted parent byte for byte.
+
+Neither the incidence-model query nor a query against this model ran.
+The archived query sources supply no authorization. A query would require
+its own configuration, preflight and production gate.
 
 This model concerns the fixed F0 globally prism-free/F-free 18+18 shell
 and exactly the recorded triangle family. General exterior pair caps,
