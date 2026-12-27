@@ -25,7 +25,7 @@ make verify
 
 The full proof that two triangles on six grids cannot intersect is an additional computation. Run `make verify-full-axes` for the complete interface enumeration. Its [reference output](logs/grids-and-triangles/two-full-exhaustion.log) lists every even support size.
 
-The [nine-triangle cover exclusion](../research/grids-and-triangles/nine-triangle-cover.md) and the [eight-triangle cover exclusion](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/eight-triangle-cover.md) have separate SAT replays. Install `python-sat` in the verification environment and place CaDiCaL and DRAT-trim on the executable path or set `CADICAL` and `DRAT_TRIM`. Run `make verify-nine-triangle-cover` for the 86 cases and `make verify-eight-triangle-cover` for the 268 cases. Each run generates and checks DRAT proofs in temporary directories. The default target enumerates the attachments only. The complete replay used CaDiCaL 3.1.0 at `6b3d70b` and DRAT-trim at `2e3b2dc`.
+The [nine-triangle cover exclusion](../research/grids-and-triangles/nine-triangle-cover.md) and the [eight-triangle cover exclusion](https://github.com/1337isnot1337/conway-99/blob/94e7df00b83b73f7bd37c85c281814803176767b/research/grids-and-triangles/eight-triangle-cover.md) have separate SAT replays. Install `python-sat` in the verification environment and place CaDiCaL and DRAT-trim on the executable path or set `CADICAL` and `DRAT_TRIM`. Run `make verify-nine-triangle-cover` for the 86 cases and `make verify-eight-triangle-cover` for the 268 cases. Each run generates and checks DRAT proofs in temporary directories. The default target enumerates the attachments only. The complete replay used CaDiCaL 3.1.0 at `6b3d70b` and DRAT-trim at `2e3b2dc`.
 
 The 41-triangle certificate uses only the Python standard library. Run `make verify-low-triangle-41` to check the 868 degree tuples, the last population and the independent expansion. It also runs as part of `make verify`.
 
@@ -39,7 +39,7 @@ make verify-ten-grid-bound
 
 The last target includes the four-missing-pair cases. For the total bound of 104, also run both SAT replays above and `make verify-double-partner` for the 919,143 six-grid cores. Install `ortools` and run `make verify-104-grid-bound` for the common-pair exclusion, three-root tables and final inequality. This target takes the preceding bounds as inputs.
 
-[ahrazzle’s level-seven contribution](https://github.com/1337isnot1337/conway-99/pull/6) provides two additional checks. Run `make verify-level-seven-standalone` for the exact Python checks, including the three JSON certificates. Run `make verify-level-seven-lean` for the kernel proof of the arithmetic implications under the stated Fricke and shell hypotheses.
+[ahrazzle’s level-seven contribution](https://github.com/1337isnot1337/conway-99/pull/6) provides two additional checks. Run `make verify-level-seven-standalone` for the [exact Python checks](https://github.com/1337isnot1337/conway-99/blob/a85f9b8a864347487d30a29f00897fc5520cda18/experiments/workspace/level_seven_standalone_verify.py), including the three JSON certificates. Run `make verify-level-seven-lean` for the [kernel proof](https://github.com/1337isnot1337/conway-99/blob/a85f9b8a864347487d30a29f00897fc5520cda18/lean/Conway99LevelSeven.lean) of the arithmetic implications under the stated Fricke and shell hypotheses. This target requires Lean 4. Set `LEAN` to the executable path if needed.
 
 ## Explore the archive
 
