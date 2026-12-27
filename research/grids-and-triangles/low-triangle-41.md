@@ -1,5 +1,7 @@
 # At least 41 triangles lie on at most two grids
 
+Proof and certificate by [orda-aska](https://github.com/1337isnot1337/conway-99/pull/7).
+
 Suppose a strongly regular graph with parameters $(99,14,1,2)$ exists. Write $d_T$ for the number of induced nine-point rook grids containing a triangle $T$. Then **at least 41 triangles have $d_T\le2$**.
 
 The change to the [zero-triangle capacity argument](zero-triangle-capacity.md) is to allow two crossing witnesses per partner at *every* positive-degree triangle. We give up the tighter individual capacities at degrees one and two. In exchange, whenever the partner lies on no grid, we can charge both unused witnesses. The resulting count needs only seven integers between zero and six with even sum at each vertex.

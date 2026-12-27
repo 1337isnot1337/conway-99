@@ -1,6 +1,6 @@
 # At least 39 triangles on at most two grids
 
-A hypothetical Conway graph has **at least 39 triangles of grid degree at most two**. The count uses a restriction on pairs of three-edge partners of a triangle on no grid. It also gives a separate constraint on triangle partitions. In any partition into 33 triangles on no grids, at least 149 pairs of its triangles have exactly one or two cross-edges.
+A hypothetical Conway graph has **at least 39 triangles of grid degree at most two**. The count uses a restriction on pairs of three-edge partners of a triangle on no grid. It also gives a separate constraint on triangle partitions. In any partition into 33 triangles on no grids, at least 149 pairs of its triangles have exactly one or two cross-edges. A separate [degree and divisibility argument by orda-aska](https://github.com/1337isnot1337/conway-99/blob/29c4031aee1811364e26f141431f8535b087c7a6/research/grids-and-triangles/low-triangle-41.md) gives at least 41 triangles of grid degree at most two.
 
 ## Count the triangles on no grid
 

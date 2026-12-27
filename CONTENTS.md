@@ -13,6 +13,21 @@ Every structural result below concerns a hypothetical strongly regular graph wit
 - [Branching among parallel full triangles](research/grids-and-triangles/branching-full-triangles.md) excludes a configuration of five grids. It gives the global bounds of 113 grids, 2,124 percolating nonedges, and 1,206 two-edge triangle pairs.
 - [Full-triangle components](research/grids-and-triangles/full-triangle-components.md) gives at most 24 full triangles and 112 grids, at least 2,142 percolating nonedges, and seven triangles on at most two grids. Its component census uses an integer obstruction on 45 vertices.
 - [The nine-triangle rook cover](research/grids-and-triangles/nine-triangle-cover.md) excludes the 27-point configuration in which full matchings join the triangles on a three-by-three rook graph.
+- [The eight-triangle rook cover](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/eight-triangle-cover.md) forces each component of full triangles to be a pencil.
+- [Double witnesses](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/double-partner-witness.md) tightens the capacity at triangles on two grids and gives at most twenty full triangles.
+- [Eight grids cannot all preserve opposite corners](research/grids-and-triangles/aligned-grid-subfamilies.md) proves an unrestricted matching obstruction and the bound of seven grids at a one-fixed-point involution.
+- [A central grid and its ten disjoint pairs](research/grids-and-triangles/central-grid-neighborhood.md) exclude the $K_{2,4}$ thirteen-grid case and leave one possible support.
+- [At most twelve grids through a vertex](research/grids-and-triangles/twelve-grid-bound.md) excludes both two-missing-pair configurations opposite a grid and finishes the unrestricted thirteen-grid exclusion.
+- [At most eleven grids through a vertex](research/grids-and-triangles/eleven-grid-bound.md) excludes all four three-missing-pair shapes and the remaining twelve-grid supports.
+- [At least five missing pairs opposite every rooted grid](research/grids-and-triangles/four-missing-cones.md) excludes all six four-edge shapes, including all 19 alternating profiles of the four-cycle.
+- [At most ten grids through a vertex](research/grids-and-triangles/ten-grid-bound.md) rules out the last eleven-grid case by two equal eigenvectors and three square profiles.
+- [A triangle on exactly four grids](research/grids-and-triangles/four-grid-triangle.md) leaves fourteen residual cores, each of which fixes the incidences of all sixty exterior vertices with twelve neighbors.
+- [Grids at different points of a full triangle](research/grids-and-triangles/full-triangle-cross-grids.md) are disjoint when formed from its prism axes. Three ten-grid roots would force at least two index pairs common to all three.
+- [Common prism pairs](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/full-triangle-common-pair.md) excludes a pair of prisms that spans a grid at all three points of a full triangle.
+- [At most 104 grids](research/grids-and-triangles/104-grid-bound.md) combines the common prism-pair exclusion with the three-root table and integer witness count. Every vertex lies on a triangle of grid degree at most two.
+- [At least 36 triangles on at most two grids](research/grids-and-triangles/low-triangle-cover.md) excludes the possible 33-triangle partition and forces a nine-point grid at equality.
+- [At least 39 triangles on at most two grids](research/grids-and-triangles/zero-triangle-capacity.md) follows by counting the witnesses lost to partners on no grid.
+- [At least 41 triangles on at most two grids](https://github.com/1337isnot1337/conway-99/blob/29c4031aee1811364e26f141431f8535b087c7a6/research/grids-and-triangles/low-triangle-41.md) follows from orda-aska’s degree count and divisibility argument.
 - [Nine-vertex grid partitions](research/grids-and-triangles/affine_grids.md) studies a construction using eleven disjoint grids and an obstruction to a particular affine matching assignment.
 - [A grid with its center missing](research/grids-and-triangles/incomplete_grid.md) derives an exterior-incidence reduction for an eight-vertex core.
 - [Corner fibers of every induced square](research/grids-and-triangles/incomplete-corner-fibers.md) excludes transitivity on each ten-point fiber and gives a square determinant test when both opposite-tip edges are present.
@@ -28,6 +43,7 @@ Every structural result below concerns a hypothetical strongly regular graph wit
 ## Eigenlattices
 
 - [Theta-series rank restrictions](research/eigenlattices/level_seven.md) derives contradictions at three ranks over $\mathbb F_7$. The exact coefficient certificates are part of `make verify`. [Rank 28](experiments/workspace/level-seven-certificate-28.json) · [Rank 30](experiments/workspace/level-seven-certificate-30.json) · [Rank 32](experiments/workspace/level-seven-certificate-32.json) · [Run logs](experiments/logs/eigenlattices/)
+- [ahrazzle’s standalone verifier and Lean proof](https://github.com/1337isnot1337/conway-99/pull/6) check the level-seven arithmetic. The Lean rank exclusions assume the Fricke relation and the stated shell bounds. The standalone verifier also checks the three archived JSON certificates.
 - [Square principal minors](research/eigenlattices/square_certificate.md) gives the determinant test on every 44-vertex set and explains its relation to prior work on the mod-7 rank.
 - [Shortest vectors and maximum independent sets](research/eigenlattices/shortest_vectors.md) identifies norm-14 integral vectors in the $-4$ eigenspace with pairs of maximum independent sets meeting in 15 vertices.
 - [Cube classes](research/eigenlattices/cube_shells.md) bounds the populations of the two shortest integral shells.
@@ -38,19 +54,6 @@ Every structural result below concerns a hypothetical strongly regular graph wit
 
 - [The one-shared-axis exclusion](research/involutions/one-shared-axis.md) proves that some paired far orbits have disjoint or identical labels. Fifteen integer norm budgets exclude the last six-axis component.
 - [Six-axis eigenvector frames](research/involutions/six-axis-frame.md) exclude any connected component on six or more axes among the squares sharing one axis, for arbitrary remaining squares.
-- [Eight grids cannot all preserve opposite corners](research/grids-and-triangles/aligned-grid-subfamilies.md) proves an unrestricted matching obstruction and the bound of seven grids at a one-fixed-point involution.
-- [A central grid and its ten disjoint pairs](research/grids-and-triangles/central-grid-neighborhood.md) exclude the $K_{2,4}$ thirteen-grid case and leave one possible support.
-- [At most twelve grids through a vertex](research/grids-and-triangles/twelve-grid-bound.md) excludes both two-missing-pair configurations opposite a grid and finishes the unrestricted thirteen-grid exclusion.
-- [At most eleven grids through a vertex](research/grids-and-triangles/eleven-grid-bound.md) excludes all four three-missing-pair shapes and the remaining twelve-grid supports.
-- [At least five missing pairs opposite every rooted grid](research/grids-and-triangles/four-missing-cones.md) excludes all six four-edge shapes, including all 19 alternating profiles of the four-cycle.
-- [At most ten grids through a vertex](research/grids-and-triangles/ten-grid-bound.md) rules out the last eleven-grid case by two equal eigenvectors and three square profiles.
-- [A triangle on exactly four grids](research/grids-and-triangles/four-grid-triangle.md) leaves fourteen residual cores, each of which fixes the incidences of all sixty exterior vertices with twelve neighbors.
-- [Grids at different points of a full triangle](research/grids-and-triangles/full-triangle-cross-grids.md) are disjoint when formed from its prism axes. Three ten-grid roots would force at least two index pairs common to all three.
-- [At most 104 grids](research/grids-and-triangles/104-grid-bound.md) combines the common prism-pair exclusion with the three-root table and integer witness count. Every vertex lies on a triangle of grid degree at most two.
-- [At least 36 triangles on at most two grids](research/grids-and-triangles/low-triangle-cover.md) excludes the possible 33-triangle partition and forces a nine-point grid at equality.
-- [At least 39 triangles on at most two grids](research/grids-and-triangles/zero-triangle-capacity.md) follows by counting the witnesses lost to partners on no grid.
-- At least **41 triangles** lie on at most two grids. The degree count and divisibility argument by orda-aska is at <https://github.com/1337isnot1337/conway-99/blob/29c4031aee1811364e26f141431f8535b087c7a6/research/grids-and-triangles/low-triangle-41.md>.
-
 - [Disconnected endpoint graph](research/involutions/connected-endpoint-squares.md) allows repeated endpoint pairs and forces component sizes six and one when all 21 squares have one shared axis.
 - [Distinct endpoint pairs](research/involutions/distinct-endpoint-squares.md) rules out every assignment of centers when all 21 squares have one shared axis and their endpoint pairs are distinct. The proof uses two exact norm counts.
 - [The Fano-plane square pairing](research/involutions/fano-square-pairing.md) excludes all 104 interface classes at a one-fixed-point involution, allowing the interfaces to break all Fano-plane symmetries.

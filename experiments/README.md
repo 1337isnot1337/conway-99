@@ -2,7 +2,7 @@
 
 ## Main checks
 
-From the repository root, use Python, GNU Make, and a C++20 compiler. The archived checks were replayed with Python 3.14 and GCC 16.
+Use Python, GNU Make, a C++20 compiler and the Boost.Multiprecision headers. Run the commands from the repository root with Python assertions enabled. The archived checks were replayed with Python 3.14 and GCC 16.
 
 ```sh
 python -m venv .venv
@@ -25,11 +25,21 @@ make verify
 
 The full proof that two triangles on six grids cannot intersect is an additional computation. Run `make verify-full-axes` for the complete interface enumeration. Its [reference output](logs/grids-and-triangles/two-full-exhaustion.log) lists every even support size.
 
-The [nine-triangle cover exclusion](../research/grids-and-triangles/nine-triangle-cover.md) has a separate SAT replay. Install `python-sat` in the verification environment and place CaDiCaL and DRAT-trim on the executable path or set `CADICAL` and `DRAT_TRIM`. Run `make verify-nine-triangle-cover`. The complete replay used CaDiCaL 3.1.0 at `6b3d70b` and DRAT-trim at `2e3b2dc`.
+The [nine-triangle cover exclusion](../research/grids-and-triangles/nine-triangle-cover.md) and the [eight-triangle cover exclusion](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/eight-triangle-cover.md) have separate SAT replays. Install `python-sat` in the verification environment and place CaDiCaL and DRAT-trim on the executable path or set `CADICAL` and `DRAT_TRIM`. Run `make verify-nine-triangle-cover` for the 86 cases and `make verify-eight-triangle-cover` for the 268 cases. Each run generates and checks DRAT proofs in temporary directories. The default target enumerates the attachments only. The complete replay used CaDiCaL 3.1.0 at `6b3d70b` and DRAT-trim at `2e3b2dc`.
 
 The 41-triangle certificate uses only the Python standard library. Run `make verify-low-triangle-41` to check the 868 degree tuples, the last population and the independent expansion. It also runs as part of `make verify`.
 
-For `make verify-ten-grid-bound` and `make verify-104-grid-bound`, install `python-flint` and `ortools` in the verification environment. Leave Python assertions enabled. The 104-grid target checks the last inequality and its three-root cases. The ten-grid and full-axis exclusions have separate replay targets.
+The ten-grid proof uses `python-flint` in addition to the default dependencies. After `make verify` and `make verify-full-axes`, replay the successive root exclusions in order.
+
+```sh
+make verify-aligned-grid-subfamilies verify-central-grid-neighborhood
+make verify-twelve-grid-bound verify-eleven-grid-bound
+make verify-ten-grid-bound
+```
+
+The last target includes the four-missing-pair cases. For the total bound of 104, also run both SAT replays above and `make verify-double-partner` for the 919,143 six-grid cores. Install `ortools` and run `make verify-104-grid-bound` for the common-pair exclusion, three-root tables and final inequality. This target takes the preceding bounds as inputs.
+
+[ahrazzle’s level-seven contribution](https://github.com/1337isnot1337/conway-99/pull/6) provides two additional checks. Run `make verify-level-seven-standalone` for the exact Python checks, including the three JSON certificates. Run `make verify-level-seven-lean` for the kernel proof of the arithmetic implications under the stated Fricke and shell hypotheses.
 
 ## Explore the archive
 

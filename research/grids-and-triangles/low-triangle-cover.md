@@ -1,6 +1,6 @@
 # At least 36 triangles on at most two grids
 
-Call a triangle low if its grid degree is at most two. The [ten-grid root bound](ten-grid-bound.md) ensures that every point lies on a low triangle. **There must be at least 36 low triangles. If there are exactly 36, the nine vertices on two low triangles form a rook grid.** The [zero-grid triangle capacity inequality](zero-triangle-capacity.md) subsequently excludes equality and gives at least 39.
+Call a triangle low if its grid degree is at most two. The [ten-grid root bound](ten-grid-bound.md) ensures that every point lies on a low triangle. **There must be at least 36 low triangles. If there are exactly 36, the nine vertices on two low triangles form a rook grid.** The [zero-grid triangle capacity inequality](zero-triangle-capacity.md) subsequently excludes equality and gives at least 39. A separate [degree and divisibility argument by orda-aska](https://github.com/1337isnot1337/conway-99/blob/29c4031aee1811364e26f141431f8535b087c7a6/research/grids-and-triangles/low-triangle-41.md) gives at least 41 triangles of grid degree at most two.
 
 The [support enumeration](../../experiments/workspace/low_triangle_cover.py) starts from the seven-axis graphs in the [104-grid count](104-grid-bound.md) and requires at least five missing pairs disjoint from each present edge. Exactly two supports have just one low axis. Both have degrees $(0,3,3,3,3,3,3)$, nine grid edges, and witness capacity $C_p=0$. In the following, a point with one low axis is called ordinary.
 

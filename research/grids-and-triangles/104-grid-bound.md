@@ -1,6 +1,6 @@
 # At most 104 grids
 
-A hypothetical Conway graph has at most **104** induced rook grids and at least **2,286** percolating nonedges. Every vertex lies on a triangle of grid degree at most two, so there are at least **33** such triangles. The [near-minimal cover argument](low-triangle-cover.md) raises this number to 36.
+A hypothetical Conway graph has at most **104** induced rook grids and at least **2,286** percolating nonedges. Every vertex lies on a triangle of grid degree at most two, so there are at least **33** such triangles. The [near-minimal cover argument](low-triangle-cover.md) raises this number to 36. A separate [degree and divisibility argument by orda-aska](https://github.com/1337isnot1337/conway-99/blob/29c4031aee1811364e26f141431f8535b087c7a6/research/grids-and-triangles/low-triangle-41.md) gives at least 41 triangles of grid degree at most two.
 
 Write $D_p$ for the graph on the seven axes through $p$, with one edge per grid through $p$. Its edge count $e_p$ is [at most ten](ten-grid-bound.md). The sum of its seven degrees is at most 20, so at least one axis has degree at most two. This proves the covering assertion.
 

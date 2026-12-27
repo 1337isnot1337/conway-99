@@ -25,7 +25,7 @@ For the path, star, four-cycle, and disjoint triangle and edge, the checker assi
 | Four-edge star | 97,336 | 1,757 | 1,136 | 0 |
 | Four-cycle and an isolated axis | 8,009 | 409 | 120 | 0 |
 
-The symmetry reduction permutes the five axes preserving the missing edge set and relabels the coordinates by symmetries of the central square. All 2,670 simultaneous assignments have entrywise nonnegative exterior Grams. None passes exact positive semidefiniteness. In the far-first order the triangle with a pendant edge gives 56,577,990 completed far graphs passing the early tests, of which 1,834 allow each axis separately. The corresponding numbers for the tree of degrees $3,2,1,1,1$ are 148,133,244 and 4,272.
+The symmetry reduction permutes the five axes preserving the missing edge set and relabels the coordinates by symmetries of the central square. None of the 2,670 simultaneous assignments has an entrywise nonnegative, positive semidefinite exterior Gram of rank at most 40. In the far-first order the triangle with a pendant edge gives 56,577,990 completed far graphs passing the early tests, of which 1,834 allow each axis separately. The corresponding numbers for the tree of degrees $3,2,1,1,1$ are 148,133,244 and 4,272.
 
 ## Alternating coordinates on the four-cycle
 
@@ -33,7 +33,7 @@ Write the missing edges in cyclic order as $01,12,23,03$. Fix one central point 
 
 Label the four sites of each missing cell by increasing central coordinate, including repeated coordinates. Across the four cells each coordinate still occurs four times. A passive grid sees either zero or two missing labels among its three disjoint passive labels. In the latter case the labels have opposite deviations. Thus the unknown interfaces together have uniform source-coordinate margins. The permutation decomposition used to enumerate the known grid-to-grid interfaces still applies. When filling the unknown interfaces, list every actual source site with the given coordinate and enumerate every assignment to the remaining target multiset. For sites of equal coordinate in one cell we may order their two grid images lexicographically. The residual degree enumeration then uses the actual four coordinate buckets, and the signed-axis counts use each site's actual coordinate.
 
-Only the zero-deviation profile supplies any of the 120 signed neighborhoods reaching the Gram test. All 120 exterior Grams have a negative eigenvalue. A second search order, filling the smallest coordinate blocks before choosing the signed axes, gave the same count. This excludes the remaining four-edge shape.
+Only the zero-deviation profile supplies any of the 120 signed neighborhoods reaching the Gram test. None of the 120 exterior Grams satisfies all three conditions. A second search order, filling the smallest coordinate blocks before choosing the signed axes, gave the same count. This excludes the remaining four-edge shape.
 
 ## Exactly eleven grids at a root
 
