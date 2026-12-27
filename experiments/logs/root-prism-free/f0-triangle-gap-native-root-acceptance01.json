@@ -1,0 +1,340 @@
+{
+  "schema": "conway99.f0.triangle-gap-native-root-acceptance.v1",
+  "status": "ROOT_ACCEPTS_COMPLETE_TRIANGLE_GAP_NATIVE_MODEL_AND_INDEPENDENT_COLD",
+  "scope": "The necessary model for the fixed first 18-vertex F0 component includes the 3,156 recorded triangle zeros. This receipt authorizes no solver query. It gives no graph or component exclusion.",
+  "ci": {
+    "conclusion": "success",
+    "event": "push",
+    "head_branch": "research/global-constraints-ab2f",
+    "run_attempt": 1,
+    "run_id": 44650016002,
+    "source_commit": "8fe94fac5cd577f24ae9d8571b3fc7639e8113f4",
+    "url": "https://github.com/1337isnot1337/conway-99/actions/runs/44650016002",
+    "jobs": [
+      {
+        "conclusion": "success",
+        "id": 136002278270,
+        "name": "prepare-and-replay",
+        "status": "completed"
+      },
+      {
+        "conclusion": "success",
+        "id": 136002515625,
+        "name": "export-model-archive (0)",
+        "status": "completed"
+      },
+      {
+        "conclusion": "success",
+        "id": 136002515705,
+        "name": "export-model-archive (1)",
+        "status": "completed"
+      },
+      {
+        "conclusion": "success",
+        "id": 136002515726,
+        "name": "export-model-archive (2)",
+        "status": "completed"
+      }
+    ]
+  },
+  "workflow": {
+    "path": ".github/workflows/conway99-triangle-gap-native-prepare.yml",
+    "bytes": 13386,
+    "sha256": "c0807fdecfc31f23854a5c0f76b31ef329c8483a7eeedff6a725d89a5eccb55f",
+    "git_blob": "231f7daaef9b78182218564d966943f9320396e8",
+    "mode": "100644"
+  },
+  "workflow_archive": {
+    "path": "experiments/archived-workflows/conway99-triangle-gap-native-prepare.yml",
+    "sha256": "c0807fdecfc31f23854a5c0f76b31ef329c8483a7eeedff6a725d89a5eccb55f",
+    "source_commit": "8fe94fac5cd577f24ae9d8571b3fc7639e8113f4"
+  },
+  "root_gate": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci-root-gate01.json",
+    "bytes": 16148,
+    "sha256": "c4838cf7575659ad1a8161d3535ae0e75673f9543be8eb33c1fcb0d9cc00e717",
+    "git_blob": "d483bb07fa326c59767681b924a00620b9f5b0c1",
+    "mode": "100644"
+  },
+  "request": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci-request01.json",
+    "bytes": 2935,
+    "sha256": "4b10159db616e27d4e15cee820f4c99acde9187c4217f30f92f763958a4b82ed",
+    "git_blob": "309c4391ba9e84e03ba5e8feb082d42166064981",
+    "mode": "100644"
+  },
+  "driver": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01-run.json",
+    "bytes": 9433,
+    "sha256": "3c5b6036160081fcd3163114fecd84d00d11653f26d7375e22310c3a6ca1524f",
+    "git_blob": "4f57641c3e2556c5132b3f967e8b02feeeb2894e",
+    "mode": "100644"
+  },
+  "driver_source": {
+    "path": "experiments/workspace/root_prism_free_f0_triangle_gap_ci.py",
+    "bytes": 17279,
+    "sha256": "bb35593aacf5f71540e2399b2880c8fe15ef074d946a4a96cc529da613c9d048",
+    "git_blob": "52c27afcedea73b474b8874581ccba4a5f1a1a93",
+    "mode": "100644"
+  },
+  "configuration": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-configuration01.json",
+    "bytes": 14242,
+    "sha256": "dc60f13b81bf12a197e897d5cdfd4fe57540f071d385bb4df4e24ff580954a9f",
+    "git_blob": "316a4c3aaac63ebd8a0caca560814151014d5c0c",
+    "mode": "100644"
+  },
+  "preparation": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/report.json",
+    "bytes": 12348,
+    "sha256": "1af4dcbfc080024a26789162008cf1ae941e0fd32cb6f88a7bdd3d4552824d60",
+    "git_blob": "1ce32fa56b94a37d16b9564d07b87de4100a2a96",
+    "mode": "100644"
+  },
+  "independent_cold": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01-cold/report.json",
+    "bytes": 9155,
+    "sha256": "3fe93be77b324a22d5d9832e981d57881d2d2c7ff518a80d3b490bfbf3b6c34f",
+    "git_blob": "f613efafe864f0a44b8d2655d2c47e9877d0d49a",
+    "mode": "100644"
+  },
+  "control_reports": {
+    "producer": {
+      "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01-controls/report.json",
+      "bytes": 1324,
+      "sha256": "61ec5c7e92b9456450bb8aa25ff58202c7b6bcb71ba290d0e609ebded4987eb6",
+      "git_blob": "7c5604a21e714f29427b8ab51e2aa21a2a007059",
+      "mode": "100644"
+    },
+    "independent": {
+      "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01-cold-controls/report.json",
+      "bytes": 1303,
+      "sha256": "064dbb661e803cc8268a57f8444630f386f879cbd930fd9fcc82391ba55e3236",
+      "git_blob": "47241ecc6d1fad0db915d5115674f56f1518d1a0",
+      "mode": "100644"
+    }
+  },
+  "owners": {
+    "controls": {
+      "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01-controls/owner.json",
+      "bytes": 1284,
+      "sha256": "56b38f3e51644a028c9479eb5ee2ac04df304e94ca4c23911c50a137fb1262dc",
+      "git_blob": "f5c6011278b5acda3853c8215f4b9c49605f449a",
+      "mode": "100644"
+    },
+    "preparation": {
+      "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/owner.json",
+      "bytes": 1269,
+      "sha256": "e2a1f87c0649628777fa9b1c40516abd3549e92daa348c9d4eb53c3bf282a9af",
+      "git_blob": "73079919fa3bc2f925825bd200b85580c825a051",
+      "mode": "100644"
+    },
+    "independent_controls": {
+      "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01-cold-controls-owner/owner.json",
+      "bytes": 1912,
+      "sha256": "f415dd2bd819aaf71856b754f32c8279e07eecf23576952c5e969ac9f6516c6b",
+      "git_blob": "95abf4b4bedd96f0d25008b98f24c8bde65ea154",
+      "mode": "100644"
+    },
+    "independent_cold": {
+      "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01-cold-owner/owner.json",
+      "bytes": 1878,
+      "sha256": "0431ff8431414a8dee0dcb16bb9d137ec775a65358d5640cc4e2c9f1c28f4a40",
+      "git_blob": "2e12b47edc739cfadb81cec9fd3a32f9f3a266dd",
+      "mode": "100644"
+    }
+  },
+  "literal_root_acceptance": {
+    "path": "experiments/logs/root-prism-free/f0-recorded-triangle-spectral-gap-literal-root-acceptance01.json",
+    "bytes": 37723,
+    "sha256": "cb33ecf2589c44dae627b3828c20a11369255051fc951c11bf27cdeeaad86897",
+    "git_blob": "12f21da0c28544d4bf23bada0e50b082c97d0d95",
+    "mode": "100644"
+  },
+  "parent_root_acceptance": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-incidence-native-root-acceptance01.json",
+    "bytes": 14417,
+    "sha256": "bb744c426034992ddae1702cdb479e61d17d9a2fa5da2a614f4d6c15643908f0",
+    "git_blob": "c40bf305e72dedec3d42cdfc862ca436380ebf76"
+  },
+  "model_archive": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/model.pb.gz",
+    "bytes": 5696512,
+    "sha256": "56bd1e6b43d36c00250443135ad5c13cf2346ad1040521b9f6a352f1d6bfe84d",
+    "git_blob": "12b60b510a2087e73f0e3ead84a1a264e6e94c81",
+    "mode": "100644"
+  },
+  "row_ledger": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/append-rows.json.gz",
+    "bytes": 108407,
+    "sha256": "b64ad4244e9a32b6a32b8266c571a5f3ac97b87d5427f5da78da1cd4c61a2140",
+    "git_blob": "a2d7038a4c25825dd6327a1c6cecfcbd4455d3bf",
+    "mode": "100644"
+  },
+  "suffix_archive": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/suffix.pb.gz",
+    "bytes": 5279,
+    "sha256": "5d864f64a9519d573e109a532239d2eb5222cbdb34aa965ed4b161416ede0ab7",
+    "git_blob": "36b0afa24ca68c0f10324cd4d404f80c9bc9be60",
+    "mode": "100644"
+  },
+  "restoration_manifest": {
+    "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/restoration-manifest.json",
+    "bytes": 2756,
+    "sha256": "d330d42a665956591d6f0a32dd0c731038caf2ef337e9ce2b3c580bba60a108a",
+    "git_blob": "54dac9dbfe965c89f70d0791b0ed55b7813d79a9",
+    "mode": "100644"
+  },
+  "parent_raw_sha256": "56f6be31b4714825fb6d546ca79420e0ee0d25da05231a0eea322e514473bed8",
+  "parent_raw_bytes": 39512348,
+  "timings_seconds": {
+    "driver": 13.059174116999998,
+    "producer_controls_worker": 0.01663477499999999,
+    "producer_controls_owner": 0.11811791299999186,
+    "preparation_worker": 9.588862233999976,
+    "preparation_owner": 9.790297103,
+    "independent_controls_worker": 0.01633243699998843,
+    "independent_controls_owner": 0.11529817400000297,
+    "independent_cold_worker": 2.789621939,
+    "independent_cold_owner": 2.871688734000003
+  },
+  "runtime": {
+    "cp_model_sha256": "b5f2a3ae5c418d11af23cb77a766fa10103c8bb71703dafa1ecad74823603f25",
+    "model_schema_sha256": "266b68151ffd6c9f5db22553442abd777031663d39e1cea649a8737f811d2eff",
+    "native_helper_sha256": "5e82da893145e1eecc67bc87ec4120c7af38e1a7e4ed0eadfc39c713bb8ed735",
+    "ortools": "9.15.6755",
+    "protobuf": "6.33.6",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "native_model_builds": 1,
+  "independent_complete_native_replays": 1,
+  "automatic_retries": 0,
+  "optimizer_calls": 0,
+  "native_query_authorized_by_this_receipt": false,
+  "graph_constructed": false,
+  "whole_component_excluded": false,
+  "all_declared_execution_bounds_met": true,
+  "all_four_owners_reaped_and_process_groups_stopped": true,
+  "parent_is_complete_raw_prefix": true,
+  "raw_model_stored_losslessly_in_model_archive": true,
+  "root_checks": {
+    "source_commit": "8fe94fac5cd577f24ae9d8571b3fc7639e8113f4",
+    "run_id": 44650016002,
+    "run_attempt": 1,
+    "original_terminal_bytes": 5864761,
+    "complete_original_terminal_files": 40,
+    "crossrefs_checked": 193,
+    "gate_dependencies": 33,
+    "all_owners_within_declared_limits_reaped_and_groups_stopped": true,
+    "original_archive_chunks": [
+      {
+        "bytes": 4194304,
+        "export_is_not_model_acceptance": true,
+        "full_bytes": 5696512,
+        "full_sha256": "56bd1e6b43d36c00250443135ad5c13cf2346ad1040521b9f6a352f1d6bfe84d",
+        "offset": 0,
+        "part": 0,
+        "part_count": 3,
+        "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/model.pb.gz",
+        "schema": "conway99.public_native_archive_chunk.v1",
+        "sha256": "930353feb0e0671f19b4e60246dcf87f426d01205448e75069ce899c61ff6486"
+      },
+      {
+        "bytes": 1502208,
+        "export_is_not_model_acceptance": true,
+        "full_bytes": 5696512,
+        "full_sha256": "56bd1e6b43d36c00250443135ad5c13cf2346ad1040521b9f6a352f1d6bfe84d",
+        "offset": 4194304,
+        "part": 1,
+        "part_count": 3,
+        "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/model.pb.gz",
+        "schema": "conway99.public_native_archive_chunk.v1",
+        "sha256": "004f4b75009b6eef1d42b8e3895953815d4993cb04fe458f5a59057f46373c4b"
+      },
+      {
+        "bytes": 0,
+        "export_is_not_model_acceptance": true,
+        "full_bytes": 5696512,
+        "full_sha256": "56bd1e6b43d36c00250443135ad5c13cf2346ad1040521b9f6a352f1d6bfe84d",
+        "offset": 5696512,
+        "part": 2,
+        "part_count": 3,
+        "path": "experiments/logs/root-prism-free/f0-triangle-gap-native-ci01/model.pb.gz",
+        "schema": "conway99.public_native_archive_chunk.v1",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "model_bytes_match_parent_plus_suffix": true,
+    "suffix_bytes": 50496,
+    "suffix_sha256": "7f1cf52e230d9145c1e6a2447ae691a5256b7ecb1e8315b076fcbd2aaca52f71",
+    "principal_minors_recomputed_from_recorded_entries": 37548,
+    "records_checked": 5364,
+    "negative_determinants": 3156,
+    "appended_unit_zero_messages_checked": 3156,
+    "row_indices_and_origins_equal_literal_records": true,
+    "scope": "The archive check recomputes the seven integer minors from each stored matrix and checks every suffix message against the literal indicator index. The independent protobuf replay ran in the original workflow."
+  },
+  "model_raw_bytes": 39562844,
+  "model_raw_sha256": "39214fee13d9afeb44486d610206bec8039c0640064ee657fd5b153b74c93534",
+  "variables": 80730,
+  "rows": 303951,
+  "total_terms": 3340452,
+  "parent_variables": 80730,
+  "parent_rows": 300795,
+  "parent_total_terms": 3337296,
+  "appended_rows": 3156,
+  "appended_terms": 3156,
+  "new_variables": 0,
+  "replaced_rows": 0,
+  "family_order": [
+    "gap_triangle_zero"
+  ],
+  "family_counts": {
+    "gap_triangle_zero": 3156
+  },
+  "family_terms": {
+    "gap_triangle_zero": 3156
+  },
+  "row_keys_sha256": "68cbeeb785a7d68e7141464bd3c9c9274bebddcd33875ea4c843494f2da44b4c",
+  "family_row_jsonl_sha256": {
+    "gap_triangle_zero": "ff424d0d2ee1a2de5cb7ff0ee39cdfdf65f3c2ed194f6474137e8fc2e9e41caf"
+  },
+  "family_row_keys_sha256": {
+    "gap_triangle_zero": "68cbeeb785a7d68e7141464bd3c9c9274bebddcd33875ea4c843494f2da44b4c"
+  },
+  "preservation": {
+    "all_original_constraint_messages_preserved": true,
+    "all_original_variable_messages_preserved": true,
+    "complete_original_parent_bytes_recovered": true,
+    "complete_parent_raw_prefix_preserved": true,
+    "new_variables": 0,
+    "original_constraint_messages_sha256": "bdc429a2e5b06f1f04be41afa0268530e87a4deae59137e7e8da708fd7700147",
+    "original_variable_messages_sha256": "290eb9dd94c2f0cf8cdf41a9a274ca27afb76315a6b8071388ea266f8c99fec9",
+    "parent_rows": 300795,
+    "parent_variables": 80730,
+    "replaced_rows": 0
+  },
+  "restoration": {
+    "parent_raw_bytes": 39512348,
+    "parent_raw_sha256": "56f6be31b4714825fb6d546ca79420e0ee0d25da05231a0eea322e514473bed8",
+    "suffix_raw_bytes": 50496,
+    "suffix_raw_sha256": "7f1cf52e230d9145c1e6a2447ae691a5256b7ecb1e8315b076fcbd2aaca52f71"
+  },
+  "complete_original_parent_bytes_recovered": true,
+  "all_original_variable_and_constraint_messages_preserved": true,
+  "all_appended_complete_constraint_messages_independently_checked": true,
+  "complete_row_origins_and_lossless_restoration_checked": true,
+  "all_original_pair_caps_included": false,
+  "second_component_completion_included": false,
+  "gap_check": {
+    "all_certified_zeros_retained": true,
+    "complete_failed_indices": 3156,
+    "complete_native_AND_messages_checked": 12624,
+    "failed_triangle_indices_sha256": "cb049b7390dfd13617d01675b0cce593377ba5bebfc6084767a49033f7ad4dbe",
+    "forward_records_bound": 5364,
+    "native_edge_variable_messages_checked": 9468,
+    "native_indicator_messages_checked": 3156,
+    "old_family_reconstructions": 0,
+    "spectral_minor_recomputations": 0
+  }
+}
