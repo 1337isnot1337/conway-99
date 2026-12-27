@@ -50,6 +50,8 @@ MUTATIONS = (
     ("off - 1080", "off - 1000"),
     ("zeros.append(len(edges))", "zeros.append(len(edges) + 1)"),
     ("not eligible or edge_fails", "eligible or edge_fails"),
+    ("len(shared) == 2", "len(shared) == 1"),
+    ("gram_quota(nbr, *shared) == 1", "gram_quota(nbr, *shared) == 2"),
     ("covers.append((i, j))", "covers.append((j, i))"),
 )
 

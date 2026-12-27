@@ -11,7 +11,7 @@ CERTIFICATES := $(addprefix $(WORKSPACE)/level-seven-certificate-,28.json 30.jso
 .PHONY: verify-root-prism-free-structure verify-incidence-core-simplification verify-refined-pattern-orbits
 .PHONY: verify-prism-zero-followup-counts verify-root-edge-components
 .PHONY: verify-complement-rook-local-stars
-verify: $(CERTIFICATES)
+verify: $(CERTIFICATES) verify-f0-pair-bound
 	cd $(WORKSPACE) && "$(PYTHON)" grid_intersections.py
 	cd $(WORKSPACE) && "$(PYTHON)" root_cover_audit.py
 	cd $(WORKSPACE) && "$(PYTHON)" level_seven_check.py
@@ -20,6 +20,11 @@ verify: $(CERTIFICATES)
 	trap 'rm -f "$$build_dir/grid_support"; rmdir "$$build_dir"' EXIT; \
 	$(CXX) -O3 -std=c++20 $(WORKSPACE)/grid_support.cpp -o "$$build_dir/grid_support"; \
 	"$$build_dir/grid_support"
+
+.PHONY: verify-f0-pair-bound
+verify-f0-pair-bound:
+	"$(PYTHON)" -I -B $(WORKSPACE)/f0_pair_bound.py --compare
+	"$(PYTHON)" -I -B $(WORKSPACE)/test_f0_pair_bound.py
 
 # Exact certificate replay for the global-constraints research branch.
 # This target performs no new SAT or mixed-integer search.

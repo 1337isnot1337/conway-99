@@ -64,14 +64,14 @@ def inverse(nbr):
     return [row[18:] for row in m]
 
 
-def domain(nbr):
-    def available(i, j):
-        return (2 - (i // 6 == j // 6) - (j in nbr[i])
-                - len(nbr[i] & nbr[j])) > 0
+def gram_quota(nbr, i, j):
+    return 2 - (i // 6 == j // 6) - (j in nbr[i]) - len(nbr[i] & nbr[j])
 
+
+def domain(nbr):
     sites, bans = [], []
     for h in combinations(SITES, 3):
-        if not all(available(i, j) for i, j in combinations(h, 2)):
+        if not all(gram_quota(nbr, i, j) > 0 for i, j in combinations(h, 2)):
             continue
         q = [2 - (i in h) - len(nbr[i].intersection(h)) for i in SITES]
         if min(q) < 0 or h[0] // 6 == h[2] // 6:
@@ -176,6 +176,9 @@ def solve(ledger=None):
                 zeros.append(len(edges))
             edges.append((i, j))
         if excluded(nonedge_fails, eligible, edge_fails):
+            shared = sorted(set(a).intersection(b))
+            check(len(shared) == 2, "selector overlap")
+            check(gram_quota(nbr, *shared) == 1, "selector unit Gram quota")
             covers.append((i, j))
     check(digest(edges) == "411052a41a473bb7199fe277516fb60c54018dec120309622a499229579791bb",
           "eligible edge order")
