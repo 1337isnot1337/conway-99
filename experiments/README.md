@@ -22,6 +22,10 @@ The decorated and root-42 replay commands are documented in their [decorated res
 
 ## Main checks
 
+Run `make verify-f0-pair-bound` for orda-aska’s two-point certificate and its mutation tests. It compares all 5,364 recorded triangle supports with the new pair constraints and checks the shared unit Gram quota for all 36 selector pairs. Python 3.10 or later suffices for this target.
+
+The 13 GitHub Actions files in `experiments/archived-workflows` record past runs. Their original paths in the receipts refer to <https://github.com/1337isnot1337/conway-99/tree/06487d94903076b07f41e47c69edecb1c0998253/.github/workflows>. The archive keeps each file byte for byte outside the live workflow directory. All one-run limits still apply.
+
 From the repository root, use Python, GNU Make, and a C++20 compiler. The archived checks were replayed with Python 3.14 and GCC 16.
 
 ```sh

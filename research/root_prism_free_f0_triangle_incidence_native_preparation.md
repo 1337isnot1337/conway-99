@@ -26,7 +26,7 @@ The first CI draft contained two old report-field accesses that the new checker 
 
 ## One owned build and independent replay
 
-The [root gate](../experiments/logs/root-prism-free/f0-triangle-incidence-native-ci-root-gate01.json), [request](../experiments/logs/root-prism-free/f0-triangle-incidence-native-ci-request01.json) and [workflow](../.github/workflows/conway99-triangle-incidence-native-prepare.yml) require the expected parent commit, exact branch, first attempt, 42 frozen dependencies and 45 explicit checkout paths.
+The [root gate](../experiments/logs/root-prism-free/f0-triangle-incidence-native-ci-root-gate01.json), [request](../experiments/logs/root-prism-free/f0-triangle-incidence-native-ci-request01.json) and workflow (<https://github.com/1337isnot1337/conway-99/blob/06487d94903076b07f41e47c69edecb1c0998253/.github/workflows/conway99-triangle-incidence-native-prepare.yml>) require the expected parent commit, exact branch, first attempt, 42 frozen dependencies and 45 explicit checkout paths.
 
 The producer has a ten-second controls worker with a fifteen-second owner, then a 120-second preparation worker with a 135-second owner. The independent controls and replay have the same respective bounds and separate owners. The complete CI driver is bounded by 420 seconds. Each owner must reap its child and stop its process group. Zero optimizer calls and zero automatic retries are permitted.
 

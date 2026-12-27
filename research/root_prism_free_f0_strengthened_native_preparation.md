@@ -138,7 +138,7 @@ attempts and unrun configurations remain preserved.
 
 ## Checkpoint 83 execution authorization
 
-The [frozen workflow](../.github/workflows/conway99-strengthened-native-prepare.yml),
+The frozen workflow (<https://github.com/1337isnot1337/conway-99/blob/06487d94903076b07f41e47c69edecb1c0998253/.github/workflows/conway99-strengthened-native-prepare.yml>),
 [root gate](../experiments/logs/root-prism-free/f0-strengthened-native-ci-root-gate01.json)
 and [request](../experiments/logs/root-prism-free/f0-strengthened-native-ci-request01.json)
 now authorize one actual preparation and one independent cold. Complete
