@@ -1,7 +1,9 @@
 WORKSPACE := experiments/workspace
 PYTHON ?= $(or $(wildcard $(CURDIR)/.venv/bin/python),python3)
+LEAN ?= lean
 CERTIFICATES := $(addprefix $(WORKSPACE)/level-seven-certificate-,28.json 30.json 32.json)
 
+.PHONY: verify-level-seven-standalone verify-level-seven-lean
 .PHONY: verify
 verify: $(CERTIFICATES)
 	cd $(WORKSPACE) && "$(PYTHON)" hoffman_singleton_double.py
@@ -153,3 +155,9 @@ verify-low-triangle-cover:
 .PHONY: verify-zero-triangle-capacity
 verify-zero-triangle-capacity:
 	cd $(WORKSPACE) && "$(PYTHON)" zero_triangle_capacity.py
+
+verify-level-seven-standalone: $(CERTIFICATES)
+	"$(PYTHON)" -O -B -W error "$(WORKSPACE)/level_seven_standalone_verify.py"
+
+verify-level-seven-lean:
+	"$(LEAN)" --trust=0 lean/Conway99LevelSeven.lean

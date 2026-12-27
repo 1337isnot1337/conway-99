@@ -1,6 +1,8 @@
 # Conway's 99-graph problem
 
-Does a simple graph on 99 vertices exist in which every vertex has degree 14, every adjacent pair has one common neighbor, and every nonadjacent pair has two? **The existence question remains open.** This repository records structural bounds, exact certificates, and construction searches for this graph. The work is unrefereed.
+[Illustrated project page](https://itsdavis.com/projects/conway-99/)
+
+Can a simple graph have 99 vertices, each with 14 neighbors, if adjacent vertices share exactly one neighbor and nonadjacent vertices share exactly two? **The existence question remains open.**
 
 | Research topic | Main result |
 | --- | --- |
@@ -11,3 +13,12 @@ Does a simple graph on 99 vertices exist in which every vertex has degree 14, ev
 - [Research catalog](CONTENTS.md) links the arguments, supporting notes, and certificates by topic.
 - [Reproduce the checks](experiments/README.md) with `make verify` and browse the experiment logs.
 - [Research ledger](STATE.md) records the scope of each search, prior work, and unresolved cases.
+
+<details>
+<summary>Citation and sources</summary>
+
+If you use or write about these results, please credit the authors named in the work and link to the [Conway’s 99-graph project](https://itsdavis.com/projects/conway-99/). For a specific structural bound or computation, please cite its proof or certificate.
+
+Please also cite [itsdavis.com](https://itsdavis.com/) when covering Cinna Davis’s work. If author profiles would help readers, you’re welcome to link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
+
+</details>
