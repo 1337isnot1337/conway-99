@@ -6,6 +6,7 @@
 #include <cstdint>
 #include <iostream>
 #include <numeric>
+#include <stdexcept>
 #include <vector>
 
 using Mask = std::uint64_t;
@@ -13,6 +14,7 @@ template<int N> using Graph = std::array<Mask, N>;
 
 template<int N, int G>
 class Incidence {
+    friend void forced_zero_control();
     static constexpr int columns = 1 + N*(N+1)/2;
     const Graph<N>& adjacency;
     const std::array<Mask, G>& grids;
@@ -154,20 +156,43 @@ public:
         } while (changed);
         if (best == -1) return true;
 
-        // Branch on the first variable in the column with the less frequent value.
+        // Try both values of one undecided variable, rarer first. Selecting a
+        // signature may force every remaining zero in this column, so both
+        // branches must recurse even if the column has no options left.
         int sign = need[best] <= left[best]-need[best];
-        auto original = trail.size();
         for (int var : options[best]) {
             if (value[var] != -1) continue;
             auto checkpoint = trail.size();
-            if (assign(var, sign) && feasible()) return true;
-            undo(checkpoint);
-            if (!assign(var, 1-sign)) break;
+            for (int choice : {sign, 1-sign}) {
+                if (assign(var, choice) && feasible()) return true;
+                undo(checkpoint);
+            }
+            return false;
         }
-        undo(original);
-        return false;
+        throw std::logic_error("positive residual count without an undecided option");
     }
 };
+
+void forced_zero_control() {
+    // Test a residual quota directly. Of the three options A, B, C, only
+    // A and C can coexist: each shares three marks with B, but just two
+    // with the other. Selecting A therefore supplies the required zero.
+    Graph<6> empty{};
+    std::array<Mask,3> grids{3,12,48};
+    Incidence<6,3> test(empty, grids, 2, 2);
+    test.supports = {0b001111, 0b010111, 0b110011};
+    test.value.assign(3, -1);
+    test.options = {};
+    test.left = test.need = {};
+    test.covers.assign(3, {0,1});
+    for (int col : {0,1}) {
+        test.options[col] = {0,1,2};
+        test.left[col] = 3;
+        test.need[col] = 2;
+    }
+    if (!test.feasible() || test.value != std::vector<int>{1,0,1})
+        throw std::logic_error("missed a feasible incidence with a forced zero");
+}
 
 void positive_control() {
     // In the ordinary rook graph mark two rows and one column, or the transpose.
@@ -213,6 +238,7 @@ bool within_quotas(const Core& a, Mask active) {
 }
 
 int main() {
+    forced_zero_control();
     positive_control();
     std::array<Mask,6> grids;
     Five inner;
