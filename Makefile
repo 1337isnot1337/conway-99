@@ -1,7 +1,9 @@
 WORKSPACE := experiments/workspace
 PYTHON ?= $(or $(wildcard $(CURDIR)/.venv/bin/python),python3)
+LEAN ?= lean
 CERTIFICATES := $(addprefix $(WORKSPACE)/level-seven-certificate-,28.json 30.json 32.json)
 
+.PHONY: verify-level-seven-standalone verify-level-seven-lean
 .PHONY: verify verify-grid-free-relaxation verify-grid-free-projectors verify-current-grid-bounds verify-general-rook-interfaces verify-rook-partner-bound verify-rook-pair-completion verify-rook-tip-boundary verify-complement-rook-incidence verify-complement-rook-a2-completion verify-root-matching-coverage verify-red-grid-bound verify-seven-red-residual verify-rook-interfaces verify-rook-interfaces-drat verify-global-constraints verify-coupled-shells
 .PHONY: verify-order-ten-count-cut verify-root-anchor-max
 .PHONY: verify-order-ten-moment-cuts verify-complement-rook-schur
@@ -217,3 +219,9 @@ verify-coupled-shells:
 	cmp "$$build_dir/orbits.json" experiments/logs/eigenlattices/coupled-shells-orbits.json; \
 	"$(PYTHON)" $(WORKSPACE)/coupled_shells_replay.py "$$build_dir/orbits.json" experiments/logs/eigenlattices/coupled-shells-low-all.json --drat-trim "$(DRAT_TRIM)"
 	"$(PYTHON)" $(WORKSPACE)/coupled_zero_fixed_proof.py --verify --drat-trim "$(DRAT_TRIM)"
+
+verify-level-seven-standalone: $(CERTIFICATES)
+	"$(PYTHON)" -O -B -W error "$(WORKSPACE)/level_seven_standalone_verify.py"
+
+verify-level-seven-lean:
+	"$(LEAN)" --trust=0 lean/Conway99LevelSeven.lean

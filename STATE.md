@@ -1,6 +1,6 @@
 # Conway 99 research ledger
 
-The endpoint is an explicit graph satisfying srg(99,14,1,2), or a verified contradiction that applies to every such graph. Neither has been obtained. All computations here are local and unrefereed.
+The existence of a strongly regular graph with parameters (99, 14, 1, 2) remains open. This ledger records the constructions tested locally and the cases the computations rule out.
 
 Checkpoint 95 accepts the [complete independent spectral-gap literal replay](experiments/logs/root-prism-free/f0-recorded-triangle-spectral-gap-literal-root-acceptance01.json): all 5,364 recorded triangles, 37,548 exact principal minors and all target origins. It confirms the 3,156 forbidden triangle indicators and both equivalent row families. Worker/owner times are 13.516/13.725 seconds under 30/45-second limits. Every exact terminal byte is preserved; root verifies the failed-index and complete row-key hashes. No native or optimizer call belongs to that replay.
 
