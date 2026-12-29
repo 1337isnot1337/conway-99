@@ -11,6 +11,7 @@ Every structural result below concerns a hypothetical strongly regular graph wit
 
 ## Independent sets
 
+- [Extending independent triples](research/independent-sets/triples/README.md) proves in Lean that every independent triple lies in an independent set of size 15.
 - [Fourteen independent vertices through a neighborhood transversal](research/independent-sets/hemisphere.md) gives a 14-vertex independent set with seven neighbors of any chosen root. It extends to a maximal independent set of size 14 through 20. [Independent-set experiments](experiments/logs/independent-sets/)
 
 ## Eigenlattices
